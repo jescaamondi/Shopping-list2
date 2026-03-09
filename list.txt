@@ -4,3 +4,10 @@ popcorn
 chocolate
 chevda
 crisps
+sugar
+salt
+cooking oil
+maize flour
+rice
+beans
+vegetable
