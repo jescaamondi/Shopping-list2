@@ -11,3 +11,9 @@ maize flour
 rice
 beans
 vegetable
+soap
+detergent
+gloves
+scouring pad
+vim
+harpic
