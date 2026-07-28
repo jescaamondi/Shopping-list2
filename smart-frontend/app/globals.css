@@ -1,0 +1,169 @@
+/* app/globals.css */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f8fafc;
+  color: #1e293b;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.app-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #2563eb;
+  margin: 0 0 4px 0;
+}
+
+.app-subtitle {
+  font-size: 16px;
+  color: #64748b;
+  margin: 0;
+}
+
+/* Big Interactive Section Cards */
+.card-section {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  border: 1px solid #e2e8f0;
+}
+
+.section-title-food {
+  font-size: 20px;
+  font-weight: 700;
+  color: #166534;
+  margin-top: 0;
+  margin-bottom: 16px;
+  border-bottom: 2px solid #bbf7d0;
+  padding-bottom: 8px;
+}
+
+.section-title-household {
+  font-size: 20px;
+  font-weight: 700;
+  color: #6b21a8;
+  margin-top: 0;
+  margin-bottom: 16px;
+  border-bottom: 2px solid #e9d5ff;
+  padding-bottom: 8px;
+}
+
+/* Massive, Large-Target Mobile Checklist Items */
+.large-list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 16px; /* Huge padding making it incredibly easy to tap on mobile */
+  background: #f8fafc;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+  user-select: none;
+  border: 1px solid #f1f5f9;
+}
+
+.large-list-item:active {
+  background: #e2e8f0;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 18px; /* Large readable text size */
+  font-weight: 600;
+  color: #334155;
+  cursor: pointer;
+  flex: 1;
+}
+
+/* Huge modern checkbox */
+.huge-checkbox {
+  width: 26px;
+  height: 26px;
+  accent-color: #2563eb;
+  cursor: pointer;
+}
+
+.item-badge {
+  font-size: 14px;
+  background: #e2e8f0;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 700;
+  color: #475569;
+}
+
+/* Strike-through styling */
+.struck-text {
+  text-decoration: line-through;
+  color: #94a3b8 !important;
+}
+
+.struck-card {
+  background: #f1f5f9 !important;
+  opacity: 0.7;
+}
+
+/* Action Buttons */
+.action-btn {
+  width: 100%;
+  padding: 16px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 14px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.2);
+}
+
+.action-btn:active {
+  transform: scale(0.98);
+}
+/* app/globals.css (Add to bottom) */
+@media print {
+  /* Hides input selectors, forms, trash cans and actions automatically when printing */
+  .no-print, 
+  form, 
+  button, 
+  input[type="number"],
+  select {
+    display: none !important;
+  }
+  
+  body {
+    background: white;
+    padding: 0;
+  }
+  
+  .card-section {
+    box-shadow: none;
+    border: none;
+    padding: 0;
+    margin-bottom: 32px;
+  }
+  
+  .large-list-item {
+    border-bottom: 1px solid #e2e8f0;
+    background: transparent;
+    border-radius: 0;
+    padding: 10px 0;
+  }
+}
+ 
